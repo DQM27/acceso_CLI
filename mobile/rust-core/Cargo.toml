@@ -41,7 +41,7 @@ required-features = ["bindgen"]
 
 [dependencies]
 control_acceso = { path = "../..", default-features = false, features = ["nube"] }
-uniffi = "0.32.0"
+uniffi = "0.33.0"
 thiserror = "2"
 chrono = "0.4.45"
 # Fachada de logging (ver `interno()` más arriba y `log` en el Cargo.toml
